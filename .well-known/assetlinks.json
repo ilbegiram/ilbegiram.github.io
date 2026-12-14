@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.ilbegiram.getbrain",
+        "sha256_cert_fingerprints": ["A5:01:CE:D0:EC:CA:0E:8B:1B:B2:82:23:03:4E:F1:8E:B7:9C:89:55:15:EA:B4:43:CD:11:6E:2E:C6:96:EA:EE"]
+      }
+    }]
